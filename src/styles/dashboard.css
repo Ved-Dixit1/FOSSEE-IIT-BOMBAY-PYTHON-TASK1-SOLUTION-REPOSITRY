@@ -1,0 +1,13 @@
+/* Dashboard specific styles (plain CSS) */
+
+.dashboard-header { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.dashboard-stats { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .dashboard-stats { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (min-width: 1024px) { .dashboard-stats { grid-template-columns: repeat(4, minmax(0,1fr)); } }
+
+.dashboard-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 1024px) { .dashboard-grid { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+
+.dashboard-card:hover { box-shadow: 0 16px 40px rgba(0,0,0,.08); transform: translateY(-1px); transition: all 150ms ease; }
+
+.chart-placeholder { height: 160px; display: grid; place-items: center; color: #6b7280; font-size: 14px; background: #fafafa; border-radius: 10px; border: 1px solid #e5e7eb; }

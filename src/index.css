@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+	html, body, #root { height: 100%; }
+	body {
+		background: linear-gradient(180deg, #f8fafc 0%, #f3f4f6 100%);
+		color: #0a0a0a;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+	h1 { font-size: 24px; font-weight: 600; letter-spacing: -0.025em; }
+	h2 { font-size: 20px; font-weight: 600; letter-spacing: -0.025em; }
+	a { color: inherit; }
+}
+
+/* Optional component helpers removed to avoid variant @apply issues in v4 */
+/* Use Tailwind classes directly in components for responsive behavior */
+
+/* scrollbar */
+* { scrollbar-width: thin; scrollbar-color: #d4d4d8 transparent; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background-color: #d4d4d8; border-radius: 9999px; border: 2px solid transparent; background-clip: content-box; }
+*::-webkit-scrollbar-track { background: transparent; }
